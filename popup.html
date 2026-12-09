@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>YouTube2MD · Settings</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header class="top">
+      <span class="tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span>
+      <h1>YouTube2MD</h1>
+      <kbd class="kbd" id="shortcut" title="Shortcut: exports the video or opens the page panel" hidden></kbd>
+    </header>
+
+    <p id="msg" class="msg" role="status" hidden></p>
+
+    <section class="w here" id="here" aria-label="This tab" hidden>
+      <p class="m">This tab</p>
+      <p class="here-t" id="hereTitle"></p>
+      <div class="here-a" id="hereActions"></div>
+    </section>
+
+    <section class="w start" id="start" aria-label="Getting started" hidden>
+      <p class="here-t">Your library is empty</p>
+      <ol>
+        <li>Open a YouTube video, channel or playlist, or an Instagram, TikTok or Facebook profile.</li>
+        <li>Click <b>Export .MD</b> (YouTube) or <b>Sort</b> (bottom left on social networks).</li>
+        <li>Your notes appear here and in <span id="startPath">Downloads/YouTube2MD</span>.</li>
+      </ol>
+    </section>
+
+    <section class="grid" id="grid" aria-label="Summary">
+      <div class="w wide ringw">
+        <svg width="74" height="74" viewBox="0 0 74 74" role="img" id="ring" aria-label="Weekly goal">
+          <circle class="rt" cx="37" cy="37" r="30"/>
+          <circle class="rp" cx="37" cy="37" r="30" stroke-dasharray="188.5" stroke-dashoffset="188.5"/>
+        </svg>
+        <div><p class="m">This week</p><p class="big"><span id="week">0</span> <small>of <span id="goal">30</span> .md</small></p><p class="m hot" id="streak">No streak</p></div>
+      </div>
+      <div class="w"><p class="m">Library</p><p class="big" id="total">0</p><p class="m">notes for your RAG</p></div>
+      <div class="w"><p class="m">Saved outliers</p><p class="big hot" id="outliers">0</p><p class="m">≥ 2× their average</p></div>
+      <div class="w wide">
+        <p class="m">By platform</p>
+        <div class="stack" id="stack" aria-hidden="true"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+    </section>
+
+    <section class="w hist" id="histBox" aria-label="History">
+      <div class="hist-h">
+        <p class="here-t">Recent</p>
+        <input type="search" id="q" placeholder="Search" aria-label="Search history">
+      </div>
+      <ul id="hist"></ul>
+      <button class="lnk-btn" id="more" type="button" aria-expanded="false">View all (<span id="count">0</span>)</button>
+      <div class="tools">
+        <button class="btn" id="index" type="button" title="One _index.md per author linking to their notes">Create indexes</button>
+        <button class="btn" id="exp" type="button">Export</button>
+        <button class="btn" id="imp" type="button">Import</button>
+        <button class="btn danger" id="clear" type="button">Clear</button>
+        <input type="file" id="file" accept=".json,application/json" hidden>
+      </div>
+    </section>
+
+    <details class="w set" id="ajustes">
+      <summary><span class="grow"><b>Settings</b><small id="sumDest"></small></span></summary>
+      <label class="row"><input type="radio" name="dest" value="downloads"><span class="grow"><b>Save to Downloads</b><small id="dlPath">Downloads/YouTube2MD/&lt;author&gt; · no permissions needed, created automatically</small></span></label>
+      <label class="row"><input type="radio" name="dest" value="folder"><span class="grow"><b>Another folder</b><small id="dirState">Not chosen · YouTube2MD is created inside</small></span><button class="btn" id="pick" type="button">Choose</button></label>
+      <div class="row" id="authRow" hidden><span class="grow"><b>The folder needs permission again</b></span><button class="btn" id="auth" type="button">Authorize</button></div>
+      <label class="row"><span class="grow"><b>Timestamps</b><small>Off = fewer tokens and better chunks</small></span><input class="tg" type="checkbox" id="ts" role="switch"></label>
+      <label class="row"><span class="grow"><b>Weekly goal</b><small>.md notes per week</small></span><input class="num" type="number" id="goalIn" min="1" max="999" inputmode="numeric"></label>
+      <p class="note">Chrome does not let you pick Downloads, Desktop or Documents directly (they are system folders). For those, use "Save to Downloads" or choose a folder inside them.</p>
+    </details>
+  </main>
+  <script src="stats.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{ "itemList": [
+  { "id": "111", "desc": "Hola mundo", "createTime": 1700000000, "author": { "uniqueId": "user1", "nickname": "Usuario Uno" },
+    "stats": { "playCount": 1000, "diggCount": 100, "commentCount": 10, "shareCount": 5, "collectCount": 7 },
+    "statsV2": { "playCount": "1500", "diggCount": "120", "commentCount": "10", "shareCount": "5", "collectCount": "7" },
+    "video": { "duration": 30, "playAddr": "https://v16.tiktokcdn.com/a.mp4", "cover": "https://p16.tiktokcdn.com/c.jpg",
+      "subtitleInfos": [{ "Url": "https://v16.tiktokcdn.com/s.vtt", "LanguageCodeName": "spa-ES", "Format": "webvtt" }, { "Url": "https://v16.tiktokcdn.com/s.srt", "Format": "srt" }] } },
+  { "id": "222", "desc": "Fotos", "createTime": 1700100000, "author": { "uniqueId": "user1", "nickname": "Usuario Uno" },
+    "stats": { "playCount": 200, "diggCount": 20, "commentCount": 1, "shareCount": 0, "collectCount": 0 },
+    "video": { "duration": 0, "cover": "https://p16.tiktokcdn.com/p.jpg" },
+    "imagePost": { "images": [ { "imageURL": { "urlList": ["https://p/1.jpg"] } }, { "imageURL": { "urlList": ["https://p/2.jpg"] } }, { "imageURL": { "urlList": ["https://p/3.jpg"] } } ] } }
+], "cursor": "20", "hasMore": true }

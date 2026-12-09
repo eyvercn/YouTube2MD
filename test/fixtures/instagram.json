@@ -1,0 +1,11 @@
+{ "data": { "xdt_api__v1__feed__user_timeline_graphql_connection": { "edges": [
+  { "node": { "code": "AAA", "pk": "1", "taken_at": 1700000000, "media_type": 1, "product_type": "feed", "like_count": 10, "comment_count": 2, "play_count": null,
+    "caption": { "text": "Una foto\ncon salto" }, "user": { "username": "eyver", "full_name": "Eyver" }, "image_versions2": { "candidates": [{ "url": "https://cdn/a.jpg" }] } } },
+  { "node": { "code": "CCC", "pk": "2", "taken_at": 1700100000, "media_type": 8, "like_count": 50, "comment_count": 5, "caption": null, "user": { "username": "eyver" },
+    "carousel_media": [
+      { "pk": "21", "media_type": 1, "image_versions2": { "candidates": [{ "url": "https://cdn/c1.jpg" }] } },
+      { "pk": "22", "media_type": 2, "video_versions": [{ "url": "https://cdn/c2.mp4" }], "image_versions2": { "candidates": [{ "url": "https://cdn/c2.jpg" }] } } ] } },
+  { "node": { "media": { "code": "RRR", "pk": "3", "taken_at": 1700200000, "media_type": 2, "product_type": "clips", "play_count": 12345, "like_count": 900, "comment_count": 40, "reshare_count": 7,
+    "video_duration": 23.4, "caption": { "text": "Un reel" }, "user": { "username": "eyver", "full_name": "Eyver" },
+    "video_versions": [{ "url": "https://cdn/r.mp4" }], "image_versions2": { "candidates": [{ "url": "https://cdn/r.jpg" }] } } } }
+] } } }

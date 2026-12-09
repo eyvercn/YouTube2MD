@@ -1,0 +1,1 @@
+SheetJS Community Edition — Apache License 2.0 — https://sheetjs.com
